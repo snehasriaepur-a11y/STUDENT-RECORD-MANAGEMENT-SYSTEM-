@@ -1,0 +1,198 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #183153;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #8ec5fc;
+}
+
+/* Home Section */
+.hero {
+    background-color: #dce9f7;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    color: #183153;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #183153;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* General Sections */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #183153;
+    margin-bottom: 25px;
+}
+
+/* Dashboard Cards */
+.dashboard-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.dashboard-card {
+    background-color: white;
+    width: 220px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.dashboard-card h3 {
+    color: #183153;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* Add Student Form */
+.form-box {
+    background-color: white;
+    max-width: 450px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+    text-align: left;
+}
+
+.form-box label {
+    display: block;
+    margin: 12px 0 6px;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #183153;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Student Records Table */
+.table-container {
+    overflow-x: auto;
+    max-width: 850px;
+    margin: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+th {
+    background-color: #183153;
+    color: white;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f5f9;
+}
+
+/* Footer */
+footer {
+    background-color: #183153;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+}
+/* Update Student Button */
+.delete-button {
+    background-color: #b83232 !important;
+}
+
+.delete-button:hover {
+    background-color: #922525 !important;
+}
+
+.form-box button:hover {
+    opacity: 0.9;
+}
+
+/* Update and Delete Sections */
+#update, #delete {
+    background-color: #eef2f7;
+}

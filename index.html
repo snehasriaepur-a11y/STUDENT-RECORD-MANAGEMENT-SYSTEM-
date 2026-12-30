@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h2>Student Management System</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#add">Add Student</a>
+            <a href="#records">Student Records</a>
+            <a href="#update">Update Student</a>
+            <a href="#delete">Delete Student</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Student Record Management System</h1>
+        <p>Manage Student Information Easily and Efficiently</p>
+        <a href="#dashboard" class="btn">Explore Dashboard</a>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="section">
+        <h2>Dashboard</h2>
+
+        <div class="dashboard-container">
+
+            <div class="dashboard-card">
+                <h3>120</h3>
+                <p>Total Students</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>06</h3>
+                <p>Total Courses</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>08</h3>
+                <p>Departments</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Add Student -->
+    <section id="add" class="section">
+        <h2>Add Student Details</h2>
+
+        <div class="form-box">
+
+            <label>Student ID</label>
+            <input type="text" placeholder="Enter Student ID">
+
+            <label>Student Name</label>
+            <input type="text" placeholder="Enter Student Name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter Email">
+
+            <label>Department</label>
+            <input type="text" placeholder="Enter Department">
+
+            <label>Year</label>
+            <input type="text" placeholder="Enter Year">
+
+            <button type="button">Add Student</button>
+
+            <p class="note">Static demonstration interface only.</p>
+
+        </div>
+    </section>
+
+    <!-- Student Records -->
+    <section id="records" class="section">
+        <h2>Student Records</h2>
+
+        <div class="table-container">
+            <table>
+
+                <tr>
+                    <th>Student ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Year</th>
+                </tr>
+
+                <tr>
+                    <td>101</td>
+                    <td>Rahul</td>
+                    <td>CSE</td>
+                    <td>II</td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>Priya</td>
+                    <td>ECE</td>
+                    <td>II</td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>Arjun</td>
+                    <td>IT</td>
+                    <td>III</td>
+                </tr>
+
+            </table>
+        </div>
+
+    </section>
+    <!-- Update Student Section -->
+<section id="update" class="section">
+
+    <h2>Update Student Details</h2>
+
+    <div class="form-box">
+
+        <label>Enter Student ID</label>
+        <input type="text" placeholder="Enter Student ID">
+
+        <label>Updated Student Name</label>
+        <input type="text" placeholder="Enter New Name">
+
+        <label>Updated Department</label>
+        <input type="text" placeholder="Enter New Department">
+
+        <label>Updated Year</label>
+        <input type="text" placeholder="Enter New Year">
+
+        <button type="button">Update Student</button>
+
+        <p class="note">Static demonstration interface only.</p>
+
+    </div>
+
+</section>
+
+<!-- Delete Student Section -->
+<section id="delete" class="section">
+
+    <h2>Delete Student Record</h2>
+
+    <div class="form-box">
+
+        <label>Enter Student ID</label>
+        <input type="text" placeholder="Enter Student ID">
+
+        <button type="button" class="delete-button">
+            Delete Student
+        </button>
+
+        <p class="note">Static demonstration interface only.</p>
+
+    </div>
+
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Student Record Management System</p>
+    </footer>
+
+</body>
+</html>
